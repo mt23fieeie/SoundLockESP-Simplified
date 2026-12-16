@@ -1,0 +1,9 @@
+This sketch is for a single browser on a trusted test network.
+It uses the same owner page and V21 serial messages as the integrated
+firmware, including board snapshots. It checks the active request ID,
+the current phase and recent board contact for browser actions.
+
+It omits exclusive control by an owner cookie, the raw RMS reading,
+the explicit relocked flag, firmware and algorithm metadata, and the
+fallback to saved network settings. Supply your own network settings
+as described in the README. A blank template is included.
