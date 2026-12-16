@@ -1,0 +1,5 @@
+Day1Hotspot.local.h
+build/
+*.bin
+*.elf
+*.map
