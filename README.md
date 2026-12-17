@@ -2,6 +2,10 @@
 
 This ESP8266 sketch connects a TM4C123 Sound Puzzle Box to a single owner's browser. The controller sets the sound target and grades the recording. The ESP8266 relays decisions over UART and serves the owner page over HTTP.
 
+## Owner webpages
+
+[Simple test page and simulated views of request 7](website/) · [Final page served by the sketch](SoundLockESP_Simplified/Day2Page.h)
+
 ## Build and run
 
 1. Install the ESP8266 Arduino core (tested with 3.1.2). Open [SoundLockESP_Simplified.ino](SoundLockESP_Simplified/SoundLockESP_Simplified.ino) in the Arduino IDE. Keep the sketch and its headers together.
